@@ -1,0 +1,6 @@
+{
+  "name": "VOYAGE",
+  "description": "고품격 실시간 교통정보 및 여행 경로/가격/일정 탐색 트래블 스마트 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

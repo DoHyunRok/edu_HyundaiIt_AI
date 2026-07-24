@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-surface: #0a0b0d;
+    --text-primary: #f1f5f9;
+    --border-color: #1e293b;
+    --card-bg: #0f1115;
+    --card-hover: #161920;
+    --secondary-text: #94a3b8;
+    --accent-blue: #2563eb;
+    --container-low: #14171d;
+  }
+
+  .light {
+    --bg-surface: #f8fafc;
+    --text-primary: #0f172a;
+    --border-color: #e2e8f0;
+    --card-bg: #ffffff;
+    --card-hover: #f1f5f9;
+    --secondary-text: #64748b;
+    --accent-blue: #2563eb;
+    --container-low: #f1f5f9;
+  }
+
+  body {
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+}
+
+/* Material Symbols Outlined Icon Custom Styling */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 22px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-outlined.fill-1 {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Custom scrollbars */
+.custom-scrollbar::-webkit-scrollbar {
+  height: 4px;
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 2px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* UrbanFlow Bento Card styling */
+.bento-card {
+  border: 1px solid var(--border-color);
+  background-color: var(--card-bg);
+  border-radius: 0.75rem;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bento-card:hover {
+  transform: translateY(-2px);
+  border-color: #3b82f6;
+  background-color: var(--card-hover);
+}
+
+.bento-card:active {
+  transform: translateY(0);
+}
+
